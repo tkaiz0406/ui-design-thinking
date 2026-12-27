@@ -37,7 +37,7 @@
 
 ### 架构图
 
-[![UI 设计思考工作流程](docs/architecture.svg)](docs/architecture.svg)
+[![UI 设计思考工作流程](docs/architecture.png)](docs/architecture.svg)
 
 ## 安装方法
 
